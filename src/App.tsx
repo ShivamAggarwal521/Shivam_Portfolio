@@ -15,7 +15,7 @@ import {
 } from "@mui/material";
 import LightModeIcon from "@mui/icons-material/LightMode";
 import DarkModeIcon from "@mui/icons-material/DarkMode";
-// import ChatEmbed from './ChatEmbed';
+import ChatEmbed from "./ChatEmbed";
 
 const themeDark = createTheme({
   palette: {
@@ -363,65 +363,7 @@ export default function App() {
         </Box>
       )}
       {/* Chatbot Section */}
-      {/* <Box
-        sx={{
-          position: "fixed",
-          bottom: 30,
-          right: 20,
-          width: 550,
-          height: 700,
-          borderRadius: "12px",
-          overflow: "hidden", // This hides any overflow
-          zIndex: 1000,
-          backgroundColor: "transparent",
-          // boxShadow: "0 4px 20px rgba(0,0,0,0.3)",
-          // Add these properties to ensure no scrollbars
-          "& iframe": {
-            scrollbarWidth: "none", // Firefox
-            msOverflowStyle: "none", // IE/Edge
-            "&::-webkit-scrollbar": {
-              // Chrome, Safari, Opera
-              display: "none",
-            },
-          },
-        }}
-      >
-        <iframe
-          src="https://21e538c6892e.ngrok-free.app"
-          width="100%"
-          height="100%"
-          style={{
-            border: "none",
-            display: "block", // Removes any default margins
-            overflow: "hidden", // Additional overflow hidden
-          }}
-          title="Chatbot"
-          scrolling="no" // Explicitly disable scrolling
-        />
-      </Box> */}
-      {/* <Box
-        sx={{
-          position: "fixed", // keeps it on top of the page
-          bottom: 30, // distance from bottom
-          right: 20, // distance from right
-          width: 550, // set fixed width
-          height: 700, // set fixed height
-          // border: "2px solid #333",
-          // borderRadius: "12px",
-          overflow: "hidden",
-          zIndex: 1000, // ensure it's above other content
-          backgroundColor: "transparent",
-          // boxShadow: "0 4px 20px rgba(0,0,0,0.3)"
-        }}
-      >
-        <iframe
-          src=" https://cfa598f7e5f5.ngrok-free.app"
-          width="100%"
-          height="100%"
-          style={{ border: "none" }}
-          title="Chatbot"
-        />
-      </Box> */}
+      <ChatEmbed />
     </ThemeProvider>
   );
 }
